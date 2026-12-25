@@ -2641,6 +2641,13 @@ textarea {
   fill: var(--color-content-main) !important;
 }
 
+.home-template .blog-header {
+  padding-top: 11rem;
+}
+.home-template .blog-header .blog-box {
+  padding-bottom: 4rem;
+}
+
 @media only screen and (max-width: 640px) {
   .home-template .blog-header {
     padding-top: 8rem;
